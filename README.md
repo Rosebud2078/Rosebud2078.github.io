@@ -15,4 +15,4 @@ There are some games I don't know how to get, either because I can't find a way 
 [Jack Lance's Games:](https://jacklance.github.io/games.html) Unable to get 'Gating' and 'Mechanic Overload!' because the mouse functions don't work. Unable to get 'Mac & CHI' because no html file is linked.   
 [Pedro's PuzzleScript Games:](https://pedrosworks.com/puzzlescript/) Unable to get any games as no html files are linked.   
 
-In the future it sounds nice to have a little picture for each game, but that would take ages for me to do so i probably wont. this whole website was vibe coded by chatgpt i dont really know what im doing.
+In the future it sounds nice to have a little picture for each game, but that would take ages for me to do so i probably wont.
